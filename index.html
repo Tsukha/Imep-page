@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IMPOSTI Construction &amp; MEP Portfolio</title>
+    <style>
+      body {
+        background-color: #eceaeb;
+        -webkit-tap-highlight-color: transparent;
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      .page {
+        padding-bottom: 1rem;
+      }
+
+      .main {
+        margin: 0 auto;
+        width: 100%;
+        max-width: 42rem;
+        padding: 1rem;
+        box-sizing: border-box;
+      }
+
+      .hero-image-container {
+        aspect-ratio: 1 / 1;
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+        border-radius: 0.75rem;
+      }
+
+      .hero-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+      }
+
+      .card-link {
+        display: block;
+        text-decoration: none;
+      }
+
+      .card-link:focus-visible {
+        outline: 2px solid rgba(0, 0, 0, 0.5);
+        outline-offset: 2px;
+      }
+
+      .secondary-image-container {
+        aspect-ratio: 928 / 1258;
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+        border-radius: 0.5rem;
+        background: #e5e7eb;
+        box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+      }
+
+      .secondary-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .caption {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        background: rgb(0 0 0 / 0.5);
+        padding: 0.5rem;
+        text-align: center;
+        font-size: 0.875rem;
+        font-weight: 700;
+        color: white;
+      }
+
+      .mb-6 {
+        margin-bottom: 1.5rem;
+      }
+
+      @media (min-width: 768px) {
+        .main {
+          padding: 1.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <main class="main">
+        <section class="mb-6">
+          <div class="hero-image-container">
+          <img
+            src="Geo.jpeg"
+            alt="IMPOSTI Construction Site Sunset"
+            class="hero-image"
+          />
+        </div>
+        </section>
+
+        <section class="grid">
+        <a
+          href="იმპოსტი - პრეზენტაცია.pdf"
+          class="card-link"
+          aria-label="Open IMPOSTI presentation"
+        >
+          <div class="secondary-image-container">
+            <img
+              src="imposti.png"
+              alt="17 Years Blueprint Concept"
+              class="secondary-image"
+            />
+            <div class="caption">
+              Imposti • იმპოსტი
+            </div>
+          </div>
+        </a>
+
+        <a
+          href="იმპოსტი მეპ - პრეზენტაცია.pdf"
+          class="card-link"
+          aria-label="Open IMPOSTI MEP presentation"
+        >
+          <div class="secondary-image-container">
+            <img
+              src="imposti mep.png"
+              alt="MEP Infrastructure and Piping"
+              class="secondary-image"
+            />
+            <div class="caption">
+              Imposti MEP • იმპოსტი მეპ
+            </div>
+          </div>
+        </a>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
